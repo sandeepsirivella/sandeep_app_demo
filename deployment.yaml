@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sandeep-app-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: sandeep-app
+  template:
+    metadata:
+      labels:
+        app: sandeep-app
+    spec:
+      containers:
+      - name: sandeep-app
+        image: 543912367838.dkr.ecr.ap-south-1.amazonaws.com/sandeep-app-demo:latest
+        ports:
+        - containerPort: 80
+

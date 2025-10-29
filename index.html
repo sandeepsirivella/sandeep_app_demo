@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sandeep App Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="nav">
+    <div class="brand">Sandeep App Demo</div>
+    <div class="tag">Professional Cloud Demo</div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Cloud-native deployment with AWS ECR &amp; EKS</h1>
+      <p>Reliable, scalable, and production-ready static frontend demonstration.</p>
+      <a class="btn" href="#gallery">View Gallery</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="gallery" class="gallery-section">
+      <h2>Visuals</h2>
+      <p class="lead">High-quality static images to represent cloud infrastructure and orchestration.</p>
+      <div class="cards">
+        <div class="card">
+          <img src="images/aws.png" alt="AWS" />
+          <h3>AWS</h3>
+          <p>Scalable cloud infrastructure.</p>
+        </div>
+        <div class="card">
+          <img src="images/kubernetes.png" alt="Kubernetes" />
+          <h3>Kubernetes</h3>
+          <p>Container orchestration and workload management.</p>
+        </div>
+        <div class="card">
+          <img src="images/cloud.jpg" alt="Cloud" />
+          <h3>Cloud Architecture</h3>
+          <p>Secure and reliable architecture patterns.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="details">
+      <div class="left">
+        <h2>About this demo</h2>
+        <p>This static web app is packaged as a Docker image, stored in AWS ECR and deployed to AWS EKS using standard Kubernetes manifests.</p>
+        <ul>
+          <li>Responsive professional layout</li>
+          <li>Ready-to-use Dockerfile</li>
+          <li>Kubernetes deployment & load balancer manifest included</li>
+        </ul>
+      </div>
+      <div class="right">
+        <h2>Quick commands</h2>
+        <pre>
+# Build and tag (replace ACCOUNT and REGION)
+docker build -t sandeep-app-demo .
+docker tag sandeep-app-demo:latest ACCOUNT.dkr.ecr.REGION.amazonaws.com/sandeep-app-demo:latest
+
+# Push to ECR (after aws ecr login)
+docker push ACCOUNT.dkr.ecr.REGION.amazonaws.com/sandeep-app-demo:latest
+
+# Kubernetes
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
+        </pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2025 Sandeep App Demo</div>
+  </footer>
+</body>
+</html>

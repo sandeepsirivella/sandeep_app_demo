@@ -1,0 +1,87 @@
+/* Professional Blue & White theme */
+:root{
+  --bg:#f6f9fc;
+  --nav:#0b3a5a;
+  --accent:#0b6fb1;
+  --card:#ffffff;
+  --muted:#6b7c86;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#163038;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Navigation */
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 36px;
+  background:linear-gradient(90deg,var(--nav), #0d4f6f);
+  color:white;
+}
+.brand{font-weight:700; font-size:18px}
+.tag{opacity:0.9; font-size:14px}
+
+/* Hero */
+.hero{
+  padding:60px 20px;
+  background:linear-gradient(180deg, rgba(11,58,90,0.95), rgba(11,111,177,0.9));
+  color:white;
+  text-align:center;
+}
+.hero-inner{max-width:1000px; margin:0 auto}
+.hero h1{font-size:36px; margin:0 0 10px}
+.hero p{margin:0 0 20px; color:rgba(255,255,255,0.9)}
+.btn{
+  display:inline-block;
+  padding:12px 20px;
+  background:var(--accent);
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:600;
+}
+
+/* Gallery */
+.gallery-section{padding:48px 20px; text-align:center}
+.gallery-section h2{margin:0 0 6px}
+.gallery-section .lead{color:var(--muted); margin-bottom:24px}
+.cards{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.card{
+  background:var(--card);
+  width:320px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(11,58,90,0.08);
+  overflow:hidden;
+  text-align:left;
+}
+.card img{width:100%; height:180px; object-fit:cover; display:block}
+.card h3{margin:16px 16px 6px}
+.card p{margin:0 16px 16px; color:var(--muted)}
+
+/* Details section */
+.details{display:flex; gap:30px; padding:30px 20px; max-width:1100px; margin:0 auto}
+.left{flex:1}
+.right{flex:1; background:linear-gradient(180deg,#ffffff,#f8fbfc); padding:20px; border-radius:8px; box-shadow:0 6px 18px rgba(11,58,90,0.03)}
+pre{background:#f3f7fa; padding:12px; border-radius:6px; color:#0b3a5a; overflow:auto}
+
+/* Footer */
+footer{padding:18px; text-align:center; color:var(--muted); margin-top:30px;}
+
+/* Responsive */
+@media (max-width:800px){
+  .details{flex-direction:column}
+  .card{width:100%}
+}

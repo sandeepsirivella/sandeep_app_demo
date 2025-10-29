@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sandeep-app-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: sandeep-app
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 80
